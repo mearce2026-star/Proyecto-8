@@ -1,0 +1,32 @@
+.contenedor {
+    width: 500px;
+    height: 320px;
+    border: 2px solid black;
+    background-color:aliceblue;
+}
+.bloque1 {
+    width: 450px;
+    height: 100px;
+    background-color: pink;
+    margin: 20px;
+    text-align: center;
+    padding-top: 60px;
+    border: 2px dashed black;
+}
+.linea {
+    width: 200px;
+    height: 180px;
+    background-color: greenyellow;
+    margin: 10px;
+    padding: 30px;
+   
+
+}
+.bloque2 {
+    width: 450px;
+    height: 100px;
+    background-color: lightblue;
+    border: 2px dashed black;
+    
+    margin: 20px;
+}
